@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Heading */
+h1{
+    background-color: #081b31;
+    color: azure;
+    font-size: 2rem;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+/* Choices Section */
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 2.5rem;
+    flex-wrap: wrap;
+}
+
+.choice{
+    width: 20vw;
+    max-width: 165px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Hover + Click effect */
+.choice:hover{
+    background-color: #081b31;
+    cursor: pointer;
+}
+
+.choice:active{
+    transform: scale(0.95);
+    background-color: #081b31;
+}
+
+/* Images */
+img{
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Scoreboard */
+h2{
+    margin-top: 2.5rem;
+    font-size: 2.5rem;
+    color: rgb(6, 6, 69);
+    text-align: center;
+}
+
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 3rem;
+    gap: 5rem;
+    flex-wrap: wrap;
+}
+
+#user-score, #comp-score{
+    font-size: 4rem;
+}
+
+/* Message */
+.msg-container{
+    margin-top: 5rem;
+    text-align: center;
+}
+
+#msg{
+    background-color: #081b31;
+    color: azure;
+    font-size: 2rem;
+    display: inline-block;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+/* Tablet */
+@media (max-width: 768px){
+    .choices{
+        gap: 2rem;
+        margin-top: 3rem;
+    }
+
+    .choice{
+        width: 25vw;
+    }
+
+    h1{
+        font-size: 1.6rem;
+    }
+
+    h2{
+        font-size: 2rem;
+    }
+
+    #user-score, #comp-score{
+        font-size: 3rem;
+    }
+
+    #msg{
+        font-size: 1.5rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px){
+    h1{
+        font-size: 1.3rem;
+    }
+
+    h2{
+        font-size: 1.6rem;
+        margin-top: 3rem;
+    }
+
+    .choices{
+        gap: 1rem;
+        margin-top: 2rem;
+    }
+
+    .choice{
+        width: 28vw;
+    }
+
+    .score-board{
+        font-size: 1.2rem;
+        gap: 2rem;
+    }
+
+    #user-score, #comp-score{
+        font-size: 2.2rem;
+    }
+
+    .msg-container{
+        margin-top: 2rem;
+    }
+
+    #msg{
+        font-size: 1.1rem;
+        padding: 0.6rem;
+    }
+}
